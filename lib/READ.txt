@@ -1,0 +1,6 @@
+全域:global
+
+主頁:HomePage
+記帳頁:BookkeepingBage
+歷史紀錄頁:HistoryPage
+統計頁:StatisticsPage
