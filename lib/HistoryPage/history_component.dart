@@ -148,10 +148,10 @@ Widget historyList(BuildContext context) => Container(
                       return ListTile(
                         dense: true,
                         title: Text(
-                          '${item.type} ${item.name.isNotEmpty ? "(${item.name})" : ""}',
+                          '${item.type} ${item.name.isNotEmpty ? "\n(${item.name})" : ""}',
                           style: const TextStyle(
                             fontWeight: FontWeight.bold,
-                            fontSize: 18,
+                            fontSize: 14,
                           ),
                         ),
                         subtitle: Text(

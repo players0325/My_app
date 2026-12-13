@@ -133,7 +133,7 @@ Widget categoryRankList(
               Icon(Icons.format_list_numbered, size: 22, color: Colors.teal),
               SizedBox(width: 8),
               Text(
-                '分類排行(${stats.length} 種分類)',
+                '分類排行(${stats.length})',
                 style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
               ),
               const Spacer(),
