@@ -130,21 +130,21 @@ Widget categoryRankList(
           alignment: Alignment.centerLeft,
           child: Row(
             children: [
-              Icon(Icons.format_list_numbered, size: 25, color: Colors.teal),
+              Icon(Icons.format_list_numbered, size: 22, color: Colors.teal),
               SizedBox(width: 8),
               Text(
-                '分類排行榜 (${stats.length} 種分類)',
-                style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+                '分類排行(${stats.length} 種分類)',
+                style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
               ),
               const Spacer(),
               Text(
                 '總支出：',
-                style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+                style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
               ),
               Text(
                 '\$ ${formatNumber(totalExpense)}', // 👈 顯示篩選範圍內的總支出金額
                 style: TextStyle(
-                  fontSize: 20,
+                  fontSize: 18,
                   fontWeight: FontWeight.bold,
                   color: Colors.red[700],
                 ),

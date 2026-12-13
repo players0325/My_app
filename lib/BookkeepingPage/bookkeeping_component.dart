@@ -91,15 +91,13 @@ Widget showThisMonthPart(BuildContext context, formatter) => Container(
         children: [
           Center(child: BookkeepingFilterDropdown()),
 
-          const SizedBox(height: 8),
-
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceEvenly,
             children: [
               Text(
                 '支出：${formatCompactNumber(accountData.bookkeepingExpense)}',
                 style: const TextStyle(
-                  fontSize: 18,
+                  fontSize: 20,
                   fontWeight: FontWeight.bold,
                   color: Colors.red,
                 ),
@@ -107,7 +105,7 @@ Widget showThisMonthPart(BuildContext context, formatter) => Container(
               Text(
                 '收入：${formatCompactNumber(accountData.bookkeepingIncome)}',
                 style: const TextStyle(
-                  fontSize: 18,
+                  fontSize: 20,
                   fontWeight: FontWeight.bold,
                   color: Colors.green,
                 ),
@@ -115,7 +113,7 @@ Widget showThisMonthPart(BuildContext context, formatter) => Container(
               Text(
                 '結餘：${formatCompactNumber(accountData.bookkeepingBalance)}',
                 style: const TextStyle(
-                  fontSize: 18,
+                  fontSize: 20,
                   fontWeight: FontWeight.bold,
                   color: Colors.blue,
                 ),
@@ -511,7 +509,7 @@ class BookkeepingFilterDropdown extends StatelessWidget {
               child: Text(
                 '今日',
                 style: TextStyle(
-                  fontSize: 25,
+                  fontSize: 20,
                   fontWeight: FontWeight.bold,
                   color: Colors.black,
                 ),
@@ -522,7 +520,7 @@ class BookkeepingFilterDropdown extends StatelessWidget {
               child: Text(
                 '本月',
                 style: TextStyle(
-                  fontSize: 25,
+                  fontSize: 20,
                   fontWeight: FontWeight.bold,
                   color: Colors.black,
                 ),
@@ -533,7 +531,7 @@ class BookkeepingFilterDropdown extends StatelessWidget {
               child: Text(
                 '今年',
                 style: TextStyle(
-                  fontSize: 25,
+                  fontSize: 20,
                   fontWeight: FontWeight.bold,
                   color: Colors.black,
                 ),
@@ -544,7 +542,7 @@ class BookkeepingFilterDropdown extends StatelessWidget {
               child: Text(
                 '全部',
                 style: TextStyle(
-                  fontSize: 25,
+                  fontSize: 20,
                   fontWeight: FontWeight.bold,
                   color: Colors.black,
                 ),
